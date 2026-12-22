@@ -31,4 +31,4 @@ My prediction was right: Honduras looks smaller (area ratio 0.84) and Africa's s
 | Larkana Fisher-Jenks class | 1 | 1 |
 | Break values (%) | 2.75, 8.39, 15.84, 25.89, 37.68 | 3.26, 8.51, 17.31, 28.82, 42.53 |
 
-My prediction was right: Larkana stays at 0.0% in class 1. No sampled household there received foreign remittances so weighting cannot change the zero. Somewhere else weights matter like 12 districts change class, shares differ by up to 4.85 points and the top break rises from 37.68 to 42.53. The Chapter 7 idea is that a choropleth depends on how values are computed and classified and Fisher-Jenks breaks follow the data, so new shares move them.
+My prediction was right: Larkana stays at 0.0% in class 1. No sampled household there received foreign remittances so weighting cannot change the zero. Somewhere else weights matter like 12 districts change class, shares differ by up to 4.85 points and the top break rises from 37.68 to 42.53. The Chapter 7 idea is that a choropleth depends on how values are computed and classified and Fisher Jenks breaks follow the data, so new shares move them.
